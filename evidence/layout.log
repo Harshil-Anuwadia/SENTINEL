@@ -1,0 +1,5 @@
+python3 tools/check_layout.py --prefix arm-none-eabi- build
+boot           base=0x08000000 MSP=0x20020000 reset=0x08000861 bytes= 5056/32768 vectors=113 OK
+app_a          base=0x08020000 MSP=0x20020000 reset=0x0802074d bytes=11164/131072 vectors=113 OK
+app_b          base=0x08040000 MSP=0x20020000 reset=0x0804074d bytes=11164/131072 vectors=113 OK
+trial_fail_b   base=0x08040000 MSP=0x20020000 reset=0x080402c9 bytes= 9832/131072 vectors=113 OK

@@ -1,0 +1,3 @@
+FLASH_BASE = 0x08000000;
+FLASH_SIZE = 32K;
+INCLUDE ld/common.ld

@@ -1,0 +1,76 @@
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c shared/boot_api.c -o build/obj/shared/boot_api.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c shared/journal.c -o build/obj/shared/journal.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -mgeneral-regs-only -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c platform/fault.c -o build/obj/platform/fault.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c shared/flash.c -o build/obj/shared/flash.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g3 -ffile-prefix-map=<checkout>=. -c platform/startup.S -o build/obj/platform/startup.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c boot/main.c -o build/obj/boot/main.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c boot/protocol.c -o build/obj/boot/protocol.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c third_party/freertos/list.c -o build/obj/third_party/freertos/list.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c third_party/freertos/tasks.c -o build/obj/third_party/freertos/tasks.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c third_party/freertos/queue.c -o build/obj/third_party/freertos/queue.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c third_party/freertos/portable/GCC/ARM_CM4F/port.c -o build/obj/third_party/freertos/portable/GCC/ARM_CM4F/port.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c app/acquisition.c -o build/obj/app/acquisition.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c app/console.c -o build/obj/app/console.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -c app/main.c -o build/obj/app/main.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -DSENTINEL_TEST_FAIL_TRIAL=1 -c app/acquisition.c -o build/fail/acquisition.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -DSENTINEL_TEST_FAIL_TRIAL=1 -c app/console.c -o build/fail/console.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -std=gnu11 -Os -g3 -ffile-prefix-map=<checkout>=. -ffunction-sections -fdata-sections -fno-common -fno-strict-aliasing -Wall -Wextra -Werror -MMD -MP -Iplatform -Ishared -Iapp -Iboot -Ithird_party/cmsis-core -Ithird_party/cmsis-device -Ithird_party/freertos/include -Ithird_party/freertos/portable/GCC/ARM_CM4F -DSENTINEL_TEST_FAIL_TRIAL=1 -c app/main.c -o build/fail/main.o
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -nostartfiles -nostdlib -Wl,--gc-sections,--fatal-warnings,--build-id=none,-z,noexecstack -Tld/boot.ld -Wl,-Map,build/boot.map build/obj/shared/boot_api.o build/obj/shared/flash.o build/obj/shared/journal.o build/obj/platform/fault.o build/obj/platform/startup.o build/obj/boot/main.o build/obj/boot/protocol.o -Wl,--start-group -lc -lgcc -Wl,--end-group -o build/boot.elf
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -nostartfiles -nostdlib -Wl,--gc-sections,--fatal-warnings,--build-id=none,-z,noexecstack -Tld/app_a.ld -Wl,-Map,build/app_a.map build/obj/shared/boot_api.o build/obj/shared/flash.o build/obj/shared/journal.o build/obj/platform/fault.o build/obj/platform/startup.o build/obj/third_party/freertos/list.o build/obj/third_party/freertos/tasks.o build/obj/third_party/freertos/queue.o build/obj/third_party/freertos/portable/GCC/ARM_CM4F/port.o build/obj/app/acquisition.o build/obj/app/console.o build/obj/app/main.o -Wl,--start-group -lc -lgcc -Wl,--end-group -o build/app_a.elf
+arm-none-eabi-size build/boot.elf
+   text	   data	    bss	    dec	    hex	filename
+   5028	      0	     56	   5084	   13dc	build/boot.elf
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -nostartfiles -nostdlib -Wl,--gc-sections,--fatal-warnings,--build-id=none,-z,noexecstack -Tld/app_b.ld -Wl,-Map,build/app_b.map build/obj/shared/boot_api.o build/obj/shared/flash.o build/obj/shared/journal.o build/obj/platform/fault.o build/obj/platform/startup.o build/obj/third_party/freertos/list.o build/obj/third_party/freertos/tasks.o build/obj/third_party/freertos/queue.o build/obj/third_party/freertos/portable/GCC/ARM_CM4F/port.o build/obj/app/acquisition.o build/obj/app/console.o build/obj/app/main.o -Wl,--start-group -lc -lgcc -Wl,--end-group -o build/app_b.elf
+arm-none-eabi-size build/app_a.elf
+   text	   data	    bss	    dec	    hex	filename
+  11132	      4	   7508	  18644	   48d4	build/app_a.elf
+arm-none-eabi-objcopy -O binary build/boot.elf build/boot.bin
+arm-none-eabi-objcopy -O binary build/app_a.elf build/app_a.bin
+arm-none-eabi-size build/app_b.elf
+   text	   data	    bss	    dec	    hex	filename
+  11132	      4	   7508	  18644	   48d4	build/app_b.elf
+arm-none-eabi-objcopy -O binary build/app_b.elf build/app_b.bin
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -nostartfiles -nostdlib -Wl,--gc-sections,--fatal-warnings,--build-id=none,-z,noexecstack -Tld/app_b.ld -Wl,-Map,build/trial_fail_b.map build/obj/shared/boot_api.o build/obj/shared/flash.o build/obj/shared/journal.o build/obj/platform/fault.o build/obj/platform/startup.o build/obj/third_party/freertos/list.o build/obj/third_party/freertos/tasks.o build/obj/third_party/freertos/queue.o build/obj/third_party/freertos/portable/GCC/ARM_CM4F/port.o build/fail/acquisition.o build/fail/console.o build/fail/main.o -Wl,--start-group -lc -lgcc -Wl,--end-group -o build/trial_fail_b.elf
+arm-none-eabi-size build/trial_fail_b.elf
+   text	   data	    bss	    dec	    hex	filename
+   9800	      4	   7508	  17312	   43a0	build/trial_fail_b.elf
+arm-none-eabi-objcopy -O binary build/trial_fail_b.elf build/trial_fail_b.bin
+cc -std=c11 -O2 -Wall -Wextra -Werror -Ishared shared/journal.c tests/test_journal.c -o build/test_journal
+cc -std=c11 -O2 -Wall -Wextra -Werror -Iapp tests/test_app.c -o build/test_app
+build/test_journal
+PASS: journal/policy/vector/CRC tests; 8706 simulated interrupted stores/erases.
+build/test_app
+PASS: 16 DMA ownership, IRQ timing and health progress checks
+HOSTCC="cc" python3 -m unittest discover -s tests -p 'test_*.py' -v
+test_crc_word_endianness_and_ff_padding (test_upload.ImageTests.test_crc_word_endianness_and_ff_padding) ... ok
+test_data_error_stops_before_commit (test_upload.ImageTests.test_data_error_stops_before_commit) ... ok
+test_discovery_and_delayed_duplicate_ready (test_upload.ImageTests.test_discovery_and_delayed_duplicate_ready) ... ok
+test_lost_final_ack_is_ambiguous_and_never_retried (test_upload.ImageTests.test_lost_final_ack_is_ambiguous_and_never_retried) ... ok
+test_vectors_and_length (test_upload.ImageTests.test_vectors_and_length) ... ok
+test_parser_programs_last_word_of_full_slot (test_upload.ProtocolTests.test_parser_programs_last_word_of_full_slot) ... ok
+test_parser_programs_short_final_word (test_upload.ProtocolTests.test_parser_programs_short_final_word) ... ok
+test_parser_rejects_crc_or_linked_slot_mismatch (test_upload.ProtocolTests.test_parser_rejects_crc_or_linked_slot_mismatch) ... ok
+test_parser_rejects_invalid_order_size_slot_and_hex (test_upload.ProtocolTests.test_parser_rejects_invalid_order_size_slot_and_hex) ... ok
+test_pyserial_cli_to_c_bootloader_parser (test_upload.ProtocolTests.test_pyserial_cli_to_c_bootloader_parser) ... ok
+test_reconnect_discards_incomplete_transfer (test_upload.ProtocolTests.test_reconnect_discards_incomplete_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.801s
+
+OK
+python3 tools/check_layout.py --prefix arm-none-eabi- build
+boot           base=0x08000000 MSP=0x20020000 reset=0x08000861 bytes= 5056/32768 vectors=113 OK
+app_a          base=0x08020000 MSP=0x20020000 reset=0x0802074d bytes=11164/131072 vectors=113 OK
+app_b          base=0x08040000 MSP=0x20020000 reset=0x0804074d bytes=11164/131072 vectors=113 OK
+trial_fail_b   base=0x08040000 MSP=0x20020000 reset=0x080402c9 bytes= 9832/131072 vectors=113 OK
+HOSTCC="cc" SENTINEL_BIN_DIR=build python3 -m unittest discover -s tests -p 'test_upload.py' -k test_pyserial_cli_to_c_bootloader_parser -v
+test_pyserial_cli_to_c_bootloader_parser (test_upload.ProtocolTests.test_pyserial_cli_to_c_bootloader_parser) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.735s
+
+OK
+build/boot.bin: OK
+build/app_a.bin: OK
+build/app_b.bin: OK
+build/trial_fail_b.bin: OK

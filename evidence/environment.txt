@@ -1,0 +1,16 @@
+2026-12-01
+PRETTY_NAME="Ubuntu 26.10"
+Linux x86_64
+GNU Make 4.4.1
+cc (Ubuntu 15.3.0-4ubuntu1) 15.3.0
+arm-none-eabi-gcc (15:15.3.rel1-1) 15.3.1 20260627
+GNU ld (2.47-6ubuntu1+33) 2.47
+Python 3.14.8
+pyserial 3.5
+Open On-Chip Debugger 0.12.0
+binutils-arm-none-eabi	1:2.47-6ubuntu1+33
+gcc-arm-none-eabi	15:15.3.rel1-1
+openocd	0.12.0-3build3
+picolibc-arm-none-eabi	1.8.12-1
+python3-serial	3.5-2build1
+Board actions performed: none. Test backends were native RAM and POSIX pseudo-terminals.
