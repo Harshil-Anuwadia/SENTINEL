@@ -2,6 +2,18 @@
 
 All observations in this guide are **expected** until someone records a physical run. Start with a fresh NUCLEO-F446RE or a board whose existing program can be replaced. Keep the wired recovery path available throughout. Log the firmware hashes, board marking and supply for each run.
 
+## Build on Ubuntu
+
+Install Arm GCC and its matching C library, GNU Make, a host C compiler, Python 3.10+ with pyserial, and OpenOCD. On Ubuntu 24.04, install them with:
+
+```sh
+sudo apt install build-essential gcc-arm-none-eabi binutils-arm-none-eabi \
+  libnewlib-arm-none-eabi openocd python3 python3-serial
+make -j4 check
+```
+
+Run `make` for a build without tests. Run either make command from the project folder. The firmware files go in `build/`. If you downloaded the ZIP, you can check the supplied binaries before rebuilding with `sha256sum -c evidence/firmware.sha256`. A different compiler can produce different binaries.
+
 ## 1. Wire the board and preserve an existing image
 
 | Board connection | Use for this build |
@@ -26,7 +38,29 @@ The first register read is DBGMCU_IDCODE. Keep the whole value and board revisio
 
 ## 2. Provision A and verify acquisition
 
-Follow the [first board run](../README.md#first-board-run). A fresh or metadata-empty device offers A. On a previously provisioned board, the uploader's target guard stops before erase if its history differs. Read the running slot and decide which milestone fits that board.
+Connect the board through its ST-LINK USB port and wire A0 to GND as described above. Back up any firmware you need before continuing. From the project folder, install the bootloader and find the board's serial port:
+
+```sh
+make flash-boot
+python3 -m serial.tools.list_ports -v
+```
+
+Close other serial programs, replace `/dev/ttyACM0` with the port you found, and run the uploader. Press the black RESET button when the uploader asks.
+
+```sh
+python3 tools/upload.py --port /dev/ttyACM0 --expect-target A \
+  --slot-a build/app_a.bin --slot-b build/app_b.bin
+```
+
+A fresh or metadata-empty device offers A. On a previously provisioned board, the uploader stops before erase if the writable slot differs. Read the running slot and choose the appropriate test for that board.
+
+After the uploader reports `STAGED`, wait a few seconds and open the serial terminal. Use Ctrl+] to exit.
+
+```sh
+python3 -m serial.tools.miniterm --eol LF -e /dev/ttyACM0 115200
+```
+
+Type `status` and `errors`. The expected healthy result is `vectors=0x8020000`, `healthy_confirmed=1`, a rising `blocks` count, a near-zero grounded input, and `health_mask=0x0`.
 
 Collect `status`, `errors`, `log`, `fault` and `stacks`. Save the terminal transcript. A confirmation event should follow the initial reset event. One planned sampling gap is counted during confirmation. With A0 initially at GND and later driven near midscale and 3V3, verify that the raw mean tracks those three levels and that min ≤ mean ≤ max. ADC codes range from 0 to 4095. For a quantitative claim measure the actual A0 voltage and reference rail and record the error.
 

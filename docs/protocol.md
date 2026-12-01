@@ -13,7 +13,7 @@ python3 tools/upload.py --port /dev/ttyACM0 \
     --slot-a build/app_a.bin --slot-b build/app_b.bin
 ```
 
-Install the bootloader via ST-LINK once, as described in the README. Run the uploader and tap the black RESET button while it searches. A bootloader with no valid image stays in recovery. On a board with a confirmed application, the uploader latches the bootloader's short entry window during reset. A bare `HELLO` can also select recovery, so close programs probing the virtual COM port while testing autonomous boot.
+Install the bootloader via ST-LINK once using the [board setup guide](board-test.md#2-provision-a-and-verify-acquisition). Run the uploader and tap the black RESET button while it searches. A bootloader with no valid image stays in recovery. On a board with a confirmed application, the uploader latches the bootloader's short entry window during reset. A bare `HELLO` can also select recovery, so close programs probing the virtual COM port while testing autonomous boot.
 
 A blank application area should offer A. After the first healthy A confirms, repeat the command to install B. To run the rollback milestone, first observe confirmed A in the application. The target guard stops before requesting an erase if the device offers A.
 
