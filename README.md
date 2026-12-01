@@ -22,12 +22,13 @@ A typical Ubuntu setup uses the following packages. The exact tools used for the
 
 ```sh
 sudo apt install build-essential gcc-arm-none-eabi binutils-arm-none-eabi openocd python3 python3-serial
-make -j4
-make check
-sha256sum -c evidence/firmware.sha256
+sha256sum -c evidence/vendor.sha256
+make -j4 check
 ```
 
-Run commands from the directory containing this README. The checksum command compares against the delivered binaries. Compiler or C-library changes can produce different valid binaries. Use `make layout` and `make check` for a new toolchain. To test the delivered hashes before rebuilding, run the checksum command immediately after unzipping.
+Run these commands from the repository root. A fresh clone builds all four images from the bundled source. The [GitHub Actions workflow](.github/workflows/firmware.yml) runs the dependency, cross-build, layout, host and virtual UART checks for pushes and pull requests to `main`.
+
+The release ZIP also includes prebuilt firmware in `build/`. To verify those exact files, run `sha256sum -c evidence/firmware.sha256` immediately after extraction. A different Arm compiler or C library can produce different valid binaries.
 
 | Target | Result |
 |---|---|

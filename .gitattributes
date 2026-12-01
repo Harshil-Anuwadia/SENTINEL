@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# The release manifest records the original bytes of upstream source and notices.
+third_party/** -text !eol
